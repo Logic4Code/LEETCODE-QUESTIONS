@@ -130,6 +130,7 @@ LEETCODE DSA QUESTIONS
 | [0037-sudoku-solver](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0075-sort-colors) |
@@ -542,6 +543,7 @@ LEETCODE DSA QUESTIONS
 | ------- |
 | [0036-valid-sudoku](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -584,6 +586,7 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0682-baseball-game) |
 | [1324-print-words-vertically](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1324-print-words-vertically) |
 | [2109-adding-spaces-to-a-string](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2109-adding-spaces-to-a-string) |
