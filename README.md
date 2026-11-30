@@ -9,6 +9,7 @@ LEETCODE DSA QUESTIONS
 | [0003-longest-substring-without-repeating-characters](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
+| [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0205-isomorphic-strings) |
 | [0347-top-k-frequent-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0347-top-k-frequent-elements) |
@@ -130,6 +131,7 @@ LEETCODE DSA QUESTIONS
 | [0046-permutations](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0056-merge-intervals) |
+| [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0179-largest-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0179-largest-number) |
@@ -540,6 +542,7 @@ LEETCODE DSA QUESTIONS
 | ------- |
 | [0036-valid-sudoku](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
+| [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Shortest Path
