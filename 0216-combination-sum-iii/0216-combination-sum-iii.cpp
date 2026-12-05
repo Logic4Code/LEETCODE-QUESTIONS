@@ -3,8 +3,7 @@ class Solution {
        if(s==n && a.size()==k) ans.push_back(a);
        if(s>n || a.size()>k) return;
        for(int i=j;i<=9;i++){
-        s+=i;
-        if(s>n) return;
+        s+=i; 
         a.push_back(i);
         solve(k,n,s,ans,a,i+1);
         a.pop_back();
