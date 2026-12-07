@@ -48,6 +48,7 @@ LEETCODE DSA QUESTIONS
 | [0020-valid-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0043-multiply-strings) |
+| [0079-word-search](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0179-largest-number) |
@@ -139,6 +140,7 @@ LEETCODE DSA QUESTIONS
 | [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0179-largest-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0179-largest-number) |
@@ -282,6 +284,7 @@ LEETCODE DSA QUESTIONS
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0100-same-tree) |
@@ -499,6 +502,7 @@ LEETCODE DSA QUESTIONS
 | [0046-permutations](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0216-combination-sum-iii) |
@@ -562,6 +566,7 @@ LEETCODE DSA QUESTIONS
 | [0037-sudoku-solver](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0079-word-search) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Shortest Path
