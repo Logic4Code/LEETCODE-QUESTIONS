@@ -392,6 +392,7 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0043-multiply-strings) |
+| [0070-climbing-stairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0292-nim-game) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0367-valid-perfect-square) |
@@ -590,6 +591,7 @@ LEETCODE DSA QUESTIONS
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0022-generate-parentheses) |
+| [0070-climbing-stairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0392-is-subsequence) |
@@ -602,6 +604,7 @@ LEETCODE DSA QUESTIONS
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0070-climbing-stairs) |
 | [0397-integer-replacement](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0509-fibonacci-number) |
 ## Simulation
