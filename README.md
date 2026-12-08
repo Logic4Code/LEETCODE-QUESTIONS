@@ -144,6 +144,7 @@ LEETCODE DSA QUESTIONS
 | [0090-subsets-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0179-largest-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0179-largest-number) |
+| [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0347-top-k-frequent-elements) |
@@ -593,6 +594,7 @@ LEETCODE DSA QUESTIONS
 | [0022-generate-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0131-palindrome-partitioning) |
+| [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0397-integer-replacement) |
