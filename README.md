@@ -149,6 +149,7 @@ LEETCODE DSA QUESTIONS
 | [0260-single-number-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0486-predict-the-winner) |
@@ -598,6 +599,7 @@ LEETCODE DSA QUESTIONS
 | [0357-count-numbers-with-unique-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0397-integer-replacement) |
+| [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
@@ -684,4 +686,12 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0912-sort-an-array) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
