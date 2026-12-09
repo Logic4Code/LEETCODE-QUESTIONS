@@ -185,6 +185,7 @@ LEETCODE DSA QUESTIONS
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2109-adding-spaces-to-a-string) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
+| [2256-minimum-average-difference](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -388,6 +389,7 @@ LEETCODE DSA QUESTIONS
 ## Prefix Sum
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2256-minimum-average-difference) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/3903-smallest-stable-index-i) |
