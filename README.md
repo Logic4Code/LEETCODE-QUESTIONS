@@ -147,6 +147,7 @@ LEETCODE DSA QUESTIONS
 | [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0260-single-number-iii) |
+| [0322-coin-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
@@ -320,6 +321,7 @@ LEETCODE DSA QUESTIONS
 | [0111-minimum-depth-of-binary-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0513-find-bottom-left-tree-value](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -596,6 +598,7 @@ LEETCODE DSA QUESTIONS
 | [0070-climbing-stairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0397-integer-replacement) |
@@ -689,9 +692,14 @@ LEETCODE DSA QUESTIONS
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
