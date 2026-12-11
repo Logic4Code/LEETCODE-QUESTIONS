@@ -9,16 +9,15 @@
 class Solution {
 public:
     ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        set<ListNode*> s;
-        while (headA != nullptr) {
-            s.insert(headA);
-            headA = headA->next;
+        ListNode * x=headA;
+        ListNode * y=headB;
+        while(x!=y){
+            if(x==NULL) x=headB;
+            else x=x->next;
+            if(y==NULL) y=headA;
+            else y=y->next;
         }
-        while (headB != nullptr) {
-            if (s.count(headB))
-                return headB;
-            headB = headB->next;
-        }
-        return 0;
+        return x;
+
     }
 };
