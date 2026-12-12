@@ -59,6 +59,7 @@ LEETCODE DSA QUESTIONS
 | [0402-remove-k-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0500-keyboard-row) |
+| [0516-longest-palindromic-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0516-longest-palindromic-subsequence) |
 | [0541-reverse-string-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0541-reverse-string-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0583-delete-operation-for-two-strings) |
 | [0692-top-k-frequent-words](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0692-top-k-frequent-words) |
@@ -617,6 +618,7 @@ LEETCODE DSA QUESTIONS
 | [0416-partition-equal-subset-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0583-delete-operation-for-two-strings) |
 | [0877-stone-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
