@@ -60,6 +60,7 @@ LEETCODE DSA QUESTIONS
 | [0451-sort-characters-by-frequency](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0500-keyboard-row) |
 | [0541-reverse-string-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0541-reverse-string-ii) |
+| [0583-delete-operation-for-two-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0583-delete-operation-for-two-strings) |
 | [0692-top-k-frequent-words](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0692-top-k-frequent-words) |
 | [0856-score-of-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -617,6 +618,7 @@ LEETCODE DSA QUESTIONS
 | [0486-predict-the-winner](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0518-coin-change-ii) |
+| [0583-delete-operation-for-two-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0583-delete-operation-for-two-strings) |
 | [0877-stone-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1025-divisor-game) |
 | [1143-longest-common-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1143-longest-common-subsequence) |
@@ -724,5 +726,6 @@ LEETCODE DSA QUESTIONS
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [0583-delete-operation-for-two-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
