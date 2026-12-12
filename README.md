@@ -64,6 +64,7 @@ LEETCODE DSA QUESTIONS
 | [0856-score-of-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1021-remove-outermost-parentheses) |
+| [1143-longest-common-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1189-maximum-number-of-balloons) |
 | [1324-print-words-vertically](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1324-print-words-vertically) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -618,6 +619,7 @@ LEETCODE DSA QUESTIONS
 | [0518-coin-change-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0518-coin-change-ii) |
 | [0877-stone-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1025-divisor-game) |
+| [1143-longest-common-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1143-longest-common-subsequence) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1262-greatest-sum-divisible-by-three) |
 ## Memoization
 |  |
@@ -719,4 +721,8 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0455-assign-cookies) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
