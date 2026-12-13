@@ -141,6 +141,7 @@ LEETCODE DSA QUESTIONS
 | [0040-combination-sum-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0073-set-matrix-zeroes) |
@@ -374,6 +375,7 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0148-sort-list) |
@@ -608,6 +610,7 @@ LEETCODE DSA QUESTIONS
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
