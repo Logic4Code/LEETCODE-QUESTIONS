@@ -736,10 +736,15 @@ LEETCODE DSA QUESTIONS
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0455-assign-cookies) |
 ## Longest Common Subsequence
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1143-longest-common-subsequence) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
