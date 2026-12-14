@@ -22,6 +22,7 @@ LEETCODE DSA QUESTIONS
 | [0532-k-diff-pairs-in-an-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0692-top-k-frequent-words](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0930-binary-subarrays-with-sum) |
 | [0954-array-of-doubled-pairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0954-array-of-doubled-pairs) |
 | [1189-maximum-number-of-balloons](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1189-maximum-number-of-balloons) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1248-count-number-of-nice-subarrays) |
@@ -176,6 +177,7 @@ LEETCODE DSA QUESTIONS
 | [0877-stone-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0912-sort-an-array) |
+| [0930-binary-subarrays-with-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0930-binary-subarrays-with-sum) |
 | [0941-valid-mountain-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0941-valid-mountain-array) |
 | [0954-array-of-doubled-pairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0954-array-of-doubled-pairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1004-max-consecutive-ones-iii) |
@@ -403,6 +405,7 @@ LEETCODE DSA QUESTIONS
 ## Prefix Sum
 |  |
 | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1248-count-number-of-nice-subarrays) |
 | [2256-minimum-average-difference](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/2256-minimum-average-difference) |
@@ -540,6 +543,7 @@ LEETCODE DSA QUESTIONS
 | [0003-longest-substring-without-repeating-characters](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0658-find-k-closest-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0658-find-k-closest-elements) |
 | [0904-fruit-into-baskets](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1358-number-of-substrings-containing-all-three-characters) |
