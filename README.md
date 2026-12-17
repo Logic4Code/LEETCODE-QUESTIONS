@@ -161,6 +161,7 @@ LEETCODE DSA QUESTIONS
 | [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0260-single-number-iii) |
+| [0300-longest-increasing-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -566,6 +567,7 @@ LEETCODE DSA QUESTIONS
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0222-count-complete-tree-nodes) |
+| [0300-longest-increasing-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -639,6 +641,7 @@ LEETCODE DSA QUESTIONS
 | [0070-climbing-stairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0392-is-subsequence) |
@@ -763,4 +766,8 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0075-sort-colors) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
