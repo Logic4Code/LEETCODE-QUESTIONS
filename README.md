@@ -180,6 +180,7 @@ LEETCODE DSA QUESTIONS
 | [0658-find-k-closest-elements](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0692-top-k-frequent-words) |
+| [0860-lemonade-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0912-sort-an-array) |
@@ -482,6 +483,7 @@ LEETCODE DSA QUESTIONS
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0611-valid-triangle-number) |
 | [0624-maximum-distance-in-arrays](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0624-maximum-distance-in-arrays) |
+| [0860-lemonade-change](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0954-array-of-doubled-pairs](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0954-array-of-doubled-pairs) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/1262-greatest-sum-divisible-by-three) |
