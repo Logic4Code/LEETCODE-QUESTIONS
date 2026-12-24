@@ -4,20 +4,14 @@ public:
         map<char,int> p;
         for(char c:s)p[c]++;
         string ans="";
-        while(!p.empty()){
-            char mc=0;
-            int mf=0;
-            for(auto it : p) {
-                if(it.second > mf) {
-                    mf = it.second;
-                    mc = it.first;
-                }
-            }
-            while(mf--) {
-                ans.push_back(mc);
-            }
-            p.erase(mc);
+       vector<pair<int,char>> x(p.size());
+      for (auto& [ch, freq] : p) {
+            x.push_back({freq, ch});
         }
+       sort(x.rbegin(),x.rend());
+       for(int i=0;i<p.size();i++){
+        while((x[i].first)--) ans+=x[i].second;
+       }
         return ans;
 
     }
