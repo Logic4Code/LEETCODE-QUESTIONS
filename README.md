@@ -165,6 +165,7 @@ LEETCODE DSA QUESTIONS
 | [0075-sort-colors](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0079-word-search) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0179-largest-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0179-largest-number) |
@@ -251,6 +252,7 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0144-binary-tree-preorder-traversal) |
@@ -269,6 +271,7 @@ LEETCODE DSA QUESTIONS
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -792,4 +795,8 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0300-longest-increasing-subsequence) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
