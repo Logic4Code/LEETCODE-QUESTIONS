@@ -172,6 +172,7 @@ LEETCODE DSA QUESTIONS
 | [0084-largest-rectangle-in-histogram](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0162-find-peak-element](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0162-find-peak-element) |
 | [0179-largest-number](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0216-combination-sum-iii) |
@@ -596,6 +597,7 @@ LEETCODE DSA QUESTIONS
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0162-find-peak-element](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0222-count-complete-tree-nodes) |
 | [0300-longest-increasing-subsequence](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/Logic4Code/LEETCODE-QUESTIONS/tree/master/0367-valid-perfect-square) |
